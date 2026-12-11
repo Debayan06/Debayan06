@@ -7,6 +7,7 @@ Marketing science manager with 10 years in data science, focused on measuring wh
   - Price and promotion modelling
   - Customer analytics: churn, segmentation, propensity
   - Forecasting and experimentation (test-and-control, lift studies)
+    
   **Industries:** Retail, CPG, BFSI and Pharma, across Middle East, US, European, LatAm and APAC markets
 
 **Tools:** Python · R · SQL · Google Meridian · Snowflake · Databricks · Power BI
