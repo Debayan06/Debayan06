@@ -12,7 +12,7 @@ Marketing science manager with 10 years in data science, focused on measuring wh
 
 **Tools:** Python · R · SQL · Google Meridian · Snowflake · Databricks · Power BI
 
-Currently building
+**Currently building**
 
 - An end-to-end MMM workflow on synthetic data: data QC with human approval, Bayesian modelling, response curves and scenario optimisation
 
